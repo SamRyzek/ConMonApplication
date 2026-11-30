@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: ConMonTracker
+
+server:
+  port: 8884
